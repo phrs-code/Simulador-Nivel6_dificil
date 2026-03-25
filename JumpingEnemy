@@ -1,0 +1,17 @@
+using Godot;
+using System;
+
+public partial class JumpingEnemy : Enemy
+{
+    public decimal altitude = 10;
+
+    public virtual void Move()
+    {
+        GD.Print("O inimigo se move a partir de pulos");
+    }
+
+    public void jump()
+    {
+        GD.Print($"O inimigo está pulando numa altitude de {altitude}m.");
+    }
+}
